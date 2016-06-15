@@ -8,8 +8,8 @@
 <p>3.Open Package Manager Console.</p>
 <p>‐Set Package source to nuget.org and Default Project to Ecommerce.DAL.
 Write these commands to console step by step:
-enable‐migrations
-add‐migration initialCreate
-update‐database<p>
+*  enable‐migrations
+*  add‐migration initialCreate
+*  update‐database<p>
 <p>4.Run the application.<p>
 <p>NOTE:In this project,MVCWebUI is a StartUp Project.<p>
